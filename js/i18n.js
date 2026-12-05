@@ -22,11 +22,20 @@
     });
   }
 
+  function normalizeText(text) {
+    let raw = text.replace(/^[ \t]*\n/, '').replace(/\n[ \t]*$/, '');
+    if (!raw.includes('\n')) return raw.trim();
+    const lines = raw.split('\n');
+    const indents = lines.filter(line => line.trim()).map(line => line.match(/^[ \t]*/)[0].length);
+    const cut = indents.length ? Math.min(...indents) : 0;
+    return lines.map(line => (line.trim() ? line.slice(cut).trimEnd() : '')).join('\n').trim();
+  }
+
   function parseLangBlock(langEl) {
     const data = {};
     langEl.childNodes.forEach(node => {
       if (node.nodeType !== 1) return;
-      data[node.tagName.toLowerCase()] = node.textContent.trim();
+      data[node.tagName.toLowerCase()] = normalizeText(node.textContent);
     });
     return data;
   }

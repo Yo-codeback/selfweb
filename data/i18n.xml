@@ -61,10 +61,6 @@
       <zh>技能</zh>
       <en>Skills</en>
     </string>
-    <string key="nav.status">
-      <zh>服務狀態</zh>
-      <en>Status</en>
-    </string>
     <string key="nav.contact">
       <zh>聯絡</zh>
       <en>Contact</en>
@@ -126,7 +122,7 @@
       <en>Interests &amp; Skills</en>
     </string>
     <string key="about.interest.minecraft">
-      <zh>麥塊</zh>
+      <zh>Minecraft</zh>
       <en>Minecraft</en>
     </string>
     <string key="about.interest.dev">
@@ -334,6 +330,62 @@
         <tags>AI,PVQC,professional English,Specialist</tags>
       </en>
     </preview>
+    <preview key="certGept">
+      <zh>
+        <title>GEPT 初級</title>
+        <org>語言訓練測驗中心</org>
+        <desc>2025 年通過全民英檢初級，證書已核發。</desc>
+        <date>2025 年</date>
+        <badge>已取證</badge>
+        <snippet>2025 年通過全民英檢初級，證書已核發。</snippet>
+        <tags>GEPT,英文,初級</tags>
+      </zh>
+      <en>
+        <title>GEPT Elementary</title>
+        <org>LTTC</org>
+        <desc>Passed the GEPT Elementary Level in 2025. The certificate has been issued.</desc>
+        <date>2025</date>
+        <badge>Issued</badge>
+        <snippet>Passed the GEPT Elementary Level in 2025. The certificate has been issued.</snippet>
+        <tags>GEPT,English,Elementary</tags>
+      </en>
+    </preview>
+    <preview key="awardGosteam">
+      <zh>
+        <title>GoSTEAM 科技之星 2026</title>
+        <org>國立臺灣師範大學</org>
+        <desc>
+          作品「水到渠成」獲得任務作動性優勝。
+
+          GoSTEAM 科技之星由國立臺灣師範大學主辦、教育部國民及學前教育署指導。名字裡的 G 是軌道、o 是珠子，STEAM 則是科學、科技、工程、藝術與數學。全國高中職隊伍在當天用事先雷切或 3D 列印的平面零件，現場組出一台多結構滾珠機關。啟動得靠物聯網或非接觸感測，例如 Wi-Fi；球一旦出發，機關自己跑完，不能再用手或遙控器插手。評審看作動、STEM 的應用、設計創新，以及整台作品好不好看。場地在新北市立三民高中逸仙堂。
+
+          我負責隊伍作品「水到渠成」的啟動系統。說一句話，或對著鏡頭擺一個姿勢，瀏覽器裡的模型就在自己的電腦上判斷，聲音和畫面不會上傳。夠有把握、也過了冷卻時間，網站才把指令送到 ESP32，舵機轉動、把球放出去。哪個詞對應哪個動作，在控制台用選單設定。
+
+          上場前可以先開測試模式練辨識，舵機不會動。語音或鏡頭要驅動硬體，得再確認一次，避免誤觸。伺服器會擋掉超出角度、太頻繁，或裝置不在線的指令；畫面上的「完成」，是等 ESP32 回報之後才顯示。註冊裝置、填上 Wi-Fi，還能直接下載已經寫好連線資料的韌體。這套東西就是當天的非接觸啟動開關。
+        </desc>
+        <date>2026 年 11 月 21 日</date>
+        <badge>任務作動性優勝</badge>
+        <snippet>用語音或姿態，經 Wi-Fi 啟動滾珠機關，獲得任務作動性優勝。</snippet>
+        <tags>滾珠機關,語音辨識,姿態辨識,ESP32</tags>
+      </zh>
+      <en>
+        <title>GoSTEAM Tech Star 2026</title>
+        <org>National Taiwan Normal University</org>
+        <desc>
+          Our piece, 水到渠成, took first place in Task Actuation.
+
+          GoSTEAM Tech Star is hosted by National Taiwan Normal University and guided by the K-12 Education Administration. In the name, G is a track and o is a bead; STEAM is science, technology, engineering, art, and mathematics. High-school teams brought flat laser-cut or 3D-printed parts and assembled a multi-structure marble machine on site. The start had to be IoT or contactless sensing, such as Wi-Fi. Once the ball was released, the machine ran by itself — no hands, no remote. Judges scored whether it ran, how it used STEM, how original the design was, and how the whole piece looked. The venue was Yixian Hall at New Taipei Municipal Sanmin High School.
+
+          I built the start system for our piece, 水到渠成. Say a word, or hold a pose for the camera. A model in the browser decides on the computer itself; audio and video are not uploaded. Only when it is confident enough, and a cooldown has passed, does the site send a command to an ESP32 so the servo turns and lets the ball go. Which word maps to which move is set with menus on the dashboard.
+
+          A test mode let us rehearse recognition before the event without moving the servo. Voice or camera control of the hardware stayed off until it was confirmed, so nothing fired by accident. The server rejects angles that are out of range, commands that arrive too fast, and anything sent to an offline device. The screen says completed only after the ESP32 reports back. Register a device, enter the Wi-Fi, and it generates firmware with the connection already filled in. On the day, this was our contactless start switch.
+        </desc>
+        <date>November 21, 2026</date>
+        <badge>Task Actuation — 1st</badge>
+        <snippet>Voice or a pose, over Wi-Fi, started the marble run. First place in Task Actuation.</snippet>
+        <tags>marble machine,voice,pose,ESP32</tags>
+      </en>
+    </preview>
     <preview key="award1">
       <zh>
         <title>智在家鄉 2024 第七屆</title>
@@ -424,16 +476,6 @@
       <en>
         <title>Yo-codeback</title>
         <desc>My GitHub profile—projects, code, and open-source contributions.</desc>
-      </en>
-    </preview>
-    <preview key="linkStatus">
-      <zh>
-        <title>服務狀態</title>
-        <desc>即時查看我的網頁服務運作狀態。</desc>
-      </zh>
-      <en>
-        <title>Service Status</title>
-        <desc>Real-time status of my web services.</desc>
       </en>
     </preview>
     <preview key="linkEmailContact">
